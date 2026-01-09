@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2027年泳装开发趋势建议 - 战略规划</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&amp;family=Noto+Serif+SC:wght@700&amp;display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', 'PingFang SC', sans-serif;
+            background-color: #fcfcfc;
+            color: #1a1a1a;
+            scroll-behavior: smooth;
+        }
+        .serif { font-family: 'Noto Serif SC', serif; }
+        .editable:hover {
+            outline: 2px dashed #3b82f6;
+            outline-offset: 4px;
+            cursor: text;
+        }
+        .editable:focus {
+            outline: 2px solid #3b82f6;
+            background: #fff;
+            padding: 2px 4px;
+            border-radius: 4px;
+        }
+        .card {
+            background: white;
+            border: 1px solid #efefef;
+            transition: all 0.3s ease;
+        }
+        .card:hover {
+            border-color: #d1d1d1;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+        }
+        .step-node {
+            position: relative;
+        }
+        .step-node::before {
+            content: '';
+            position: absolute;
+            left: -25px;
+            top: 8px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #000;
+        }
+        /* 保存状态提示 */
+        #save-indicator {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #000;
+            color: #fff;
+            font-size: 12px;
+            padding: 8px 16px;
+            border-radius: 99px;
+            opacity: 0;
+            transition: opacity 0.3s;
+            pointer-events: none;
+            z-index: 100;
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.top-0{top:0px}.z-50{z-index:50}.order-1{order:1}.order-2{order:2}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-12{margin-bottom:3rem}.mb-16{margin-bottom:4rem}.mb-2{margin-bottom:0.5rem}.mb-24{margin-bottom:6rem}.mb-32{margin-bottom:8rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.ml-6{margin-left:1.5rem}.mt-4{margin-top:1rem}.mt-40{margin-top:10rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.inline-block{display:inline-block}.flex{display:flex}.grid{display:grid}.h-1{height:0.25rem}.h-16{height:4rem}.h-4{height:1rem}.h-\[1px\]{height:1px}.h-full{height:100%}.w-24{width:6rem}.w-\[1px\]{width:1px}.w-\[55\%\]{width:55%}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-4xl{max-width:56rem}.max-w-6xl{max-width:72rem}.max-w-7xl{max-width:80rem}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.items-start{align-items:flex-start}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-16{gap:4rem}.gap-2{gap:0.5rem}.gap-20{gap:5rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.space-y-16 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(4rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(4rem * var(--tw-space-y-reverse))}.space-y-40 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(10rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(10rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-\[3rem\]{border-radius:3rem}.rounded-full{border-radius:9999px}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-l{border-left-width:1px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.border-gray-300{--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.border-gray-50{--tw-border-opacity:1;border-color:rgb(249 250 251 / var(--tw-border-opacity, 1))}.bg-\[\#1a1a1a\]{--tw-bg-opacity:1;background-color:rgb(26 26 26 / var(--tw-bg-opacity, 1))}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-gray-100{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.bg-gray-200{--tw-bg-opacity:1;background-color:rgb(229 231 235 / var(--tw-bg-opacity, 1))}.bg-gray-700{--tw-bg-opacity:1;background-color:rgb(55 65 81 / var(--tw-bg-opacity, 1))}.p-16{padding:4rem}.p-8{padding:2rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-8{padding-left:2rem;padding-right:2rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-32{padding-bottom:8rem}.pl-10{padding-left:2.5rem}.pt-40{padding-top:10rem}.text-left{text-align:left}.text-center{text-align:center}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-6xl{font-size:3.75rem;line-height:1}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-light{font-weight:300}.font-medium{font-weight:500}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-\[0\.2em\]{letter-spacing:0.2em}.tracking-\[0\.3em\]{letter-spacing:0.3em}.tracking-\[0\.5em\]{letter-spacing:0.5em}.tracking-tighter{letter-spacing:-0.05em}.tracking-widest{letter-spacing:0.1em}.text-blue-500{--tw-text-opacity:1;color:rgb(59 130 246 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-green-400{--tw-text-opacity:1;color:rgb(74 222 128 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-0{opacity:0}.opacity-100{opacity:1}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-700{transition-duration:700ms}.hover\:bg-black:hover{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-700:hover{--tw-bg-opacity:1;background-color:rgb(29 78 216 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-50:hover{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}@media (min-width: 768px){.md\:order-1{order:1}.md\:order-2{order:2}.md\:col-span-4{grid-column:span 4 / span 4}.md\:col-span-8{grid-column:span 8 / span 8}.md\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}</style></head>
+<body class="antialiased transition-opacity duration-700 opacity-100">
+
+    <!-- 保存状态提示 -->
+    <div id="save-indicator" style="opacity: 0;">已自动保存到本地</div>
+
+    <!-- 导航栏 -->
+    <nav class="fixed top-0 w-full z-50 glass-nav border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <span class="text-xs uppercase tracking-[0.2em] font-bold">Strategy 2027</span>
+                <span class="h-4 w-[1px] bg-gray-200"></span>
+                <span class="text-[10px] text-gray-400 uppercase tracking-widest">Future Roadmap</span>
+            </div>
+            <div class="flex gap-4">
+                <!-- 新增保存按钮 -->
+                <button onclick="saveAndDownload()" class="text-[11px] bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition font-bold uppercase tracking-widest">保存并下载代码</button>
+                <button onclick="window.print()" class="text-[11px] uppercase tracking-widest border border-gray-300 px-5 py-2 rounded-full hover:bg-black hover:text-white transition-all">Download PDF</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto pt-40 pb-32 px-8">
+        
+        <!-- 核心标题区 -->
+        <header class="mb-24">
+            <div class="inline-block bg-gray-100 px-3 py-1 rounded mb-6">
+                <p class="text-[10px] uppercase tracking-widest font-bold">Strategic Pivot</p>
+            </div>
+            <h1 id="roadmap-title" class="text-6xl serif mb-8 leading-tight editable" contenteditable="true" data-permanent-val="2027年泳装定位建议与执行战略">2027年泳装定位建议与执行战略</h1>
+            <p id="roadmap-subtitle" class="text-xl text-gray-500 max-w-2xl leading-relaxed editable" contenteditable="true" data-permanent-val="从被动应对市场衰退，转变为主动驱动业务增长。基于24-25年复盘，本规划致力于构建以新品为核心、多渠道均衡的增长模型。">从被动应对市场衰退，转变为主动驱动业务增长。基于24-25年复盘，本规划致力于构建以新品为核心、多渠道均衡的增长模型。</p>
+        </header>
+
+        <!-- 2027 战略愿景看板 -->
+        <section class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-32">
+            <div class="card p-8 rounded-2xl bg-black text-white">
+                <p class="text-gray-400 text-[10px] uppercase tracking-widest mb-4">2027 提货额目标</p>
+                <div class="flex items-baseline gap-2">
+                    <span id="target-value" class="text-4xl font-light serif editable" contenteditable="true" data-permanent-val="4,000">4,000</span>
+                    <span class="text-xs text-gray-400">万+</span>
+                </div>
+                <p class="text-green-400 text-[10px] mt-4 font-medium uppercase tracking-tighter">↑ 48% Growth vs 2025</p>
+            </div>
+            <div class="card p-8 rounded-2xl">
+                <p class="text-gray-400 text-[10px] uppercase tracking-widest mb-4">新品占比设定</p>
+                <div class="flex items-baseline gap-2">
+                    <span id="new-ratio" class="text-4xl font-light serif editable" contenteditable="true" data-permanent-val="55">55</span>
+                    <span class="text-xs text-gray-400">%</span>
+                </div>
+                <div class="w-full bg-gray-100 h-1 mt-6 rounded-full overflow-hidden">
+                    <div class="bg-black h-full w-[55%]"></div>
+                </div>
+            </div>
+            <div class="card p-8 rounded-2xl">
+                <p class="text-gray-400 text-[10px] uppercase tracking-widest mb-4">综合毛利率目标</p>
+                <div class="flex items-baseline gap-2">
+                    <span id="margin-target" class="text-4xl font-light serif editable" contenteditable="true" data-permanent-val="28">28</span>
+                    <span class="text-xs text-gray-400">%</span>
+                </div>
+                <p class="text-gray-400 text-[10px] mt-4 uppercase">优化目标: +2.2pp</p>
+            </div>
+            <div class="card p-8 rounded-2xl">
+                <p class="text-gray-400 text-[10px] uppercase tracking-widest mb-4">新品成单率</p>
+                <div class="flex items-baseline gap-2">
+                    <span id="success-rate" class="text-4xl font-light serif editable" contenteditable="true" data-permanent-val="70">70</span>
+                    <span class="text-xs text-gray-400">%</span>
+                </div>
+                <p class="text-gray-400 text-[10px] mt-4 uppercase tracking-tighter">基于快速迭代机制</p>
+            </div>
+        </section>
+
+        <!-- 核心趋势分析 -->
+        <section class="space-y-40">
+            
+            <!-- 趋势一：新品驱动引擎 -->
+            <div class="grid md:grid-cols-12 gap-16">
+                <div class="md:col-span-4">
+                    <h2 class="text-xs font-bold uppercase tracking-[0.3em] text-gray-400 mb-6">Trend 01</h2>
+                    <h3 id="trend1-title" class="text-3xl serif mb-6 editable" contenteditable="true" data-permanent-val="新品驱动：&lt;br&gt;重构核心增长引擎">新品驱动：<br>重构核心增长引擎</h3>
+                    <p id="trend1-desc" class="text-gray-500 text-sm leading-relaxed editable" contenteditable="true" data-permanent-val="2027年起，我们将新品占比恢复至55%以上，并引入“小单快反”机制。">2027年起，我们将新品占比恢复至55%以上，并引入“小单快反”机制。</p>
+                </div>
+                <div class="md:col-span-8">
+                    <div class="card rounded-3xl overflow-hidden">
+                        <div class="p-8 border-b border-gray-50 flex justify-between items-center">
+                            <span class="text-xs font-bold uppercase tracking-widest">创新方向示例</span>
+                            <span class="text-[10px] text-blue-500 font-bold uppercase">Innovation Map</span>
+                        </div>
+                        <div class="grid grid-cols-2">
+                            <div class="p-8 border-r border-gray-50">
+                                <p class="font-bold mb-2 text-sm uppercase">功能创新</p>
+                                <p id="innov-func" class="text-gray-500 text-xs editable" contenteditable="true" data-permanent-val="防晒、快干、塑形面料升级">防晒、快干、塑形面料升级</p>
+                            </div>
+                            <div class="p-8">
+                                <p class="font-bold mb-2 text-sm uppercase">材料创新</p>
+                                <p id="innov-mat" class="text-gray-500 text-xs editable" contenteditable="true" data-permanent-val="高弹冷感材料、养肤保湿面料、防晒抗菌面料">高弹冷感材料、养肤保湿面料、防晒抗菌面料</p>
+                            </div>
+                            <div class="p-8 border-t border-r border-gray-50">
+                                <p class="font-bold mb-2 text-sm uppercase">风格创新</p>
+                                <p id="innov-style" class="text-gray-500 text-xs editable" contenteditable="true" data-permanent-val="复古风、都市运动风差异化开发">复古风、都市运动风差异化开发</p>
+                            </div>
+                            <div class="p-8 border-t border-gray-50">
+                                <p class="font-bold mb-2 text-sm uppercase">设计创新</p>
+                                <p id="innov-design" class="text-gray-500 text-xs editable" contenteditable="true" data-permanent-val="高腰、露背或结构改进">高腰、露背或结构改进</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 趋势二：渠道多元化与新战区 -->
+            <div class="grid md:grid-cols-12 gap-16">
+                <div class="md:col-span-8 order-2 md:order-1">
+                    <div class="overflow-x-auto">
+                        <table class="w-full">
+                            <thead>
+                                <tr class="text-[10px] uppercase tracking-widest text-gray-400 border-b border-gray-100">
+                                    <th class="py-6 text-left font-medium">渠道 Channel</th>
+                                    <th class="py-6 text-left font-medium">2027 占比目标</th>
+                                    <th class="py-6 text-left font-medium">战略职能</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-sm">
+                                <tr class="border-b border-gray-50 hover:bg-gray-50 transition-colors">
+                                    <td id="chan1-name" class="py-6 font-bold editable" contenteditable="true" data-permanent-val="宝谷渠道">宝谷渠道</td>
+                                    <td id="chan1-ratio" class="py-6 editable" contenteditable="true" data-permanent-val="60%">60%</td>
+                                    <td id="chan1-func" class="py-6 text-gray-500 text-xs editable" contenteditable="true" data-permanent-val="稳定规模，毛利优化">稳定规模，毛利优化</td>
+                                </tr>
+                                <tr class="border-b border-gray-50 hover:bg-gray-50 transition-colors">
+                                    <td id="chan2-name" class="py-6 font-bold editable" contenteditable="true" data-permanent-val="可吉渠道">可吉渠道</td>
+                                    <td id="chan2-ratio" class="py-6 editable" contenteditable="true" data-permanent-val="35%">35%</td>
+                                    <td id="chan2-func" class="py-6 text-gray-500 text-xs editable" contenteditable="true" data-permanent-val="高速增长，专属开发">高速增长，专属开发</td>
+                                </tr>
+                                <tr class="border-b border-gray-50 hover:bg-gray-50 transition-colors">
+                                    <td id="chan3-name" class="py-6 font-bold editable" contenteditable="true" data-permanent-val="抖音/京东旗舰店">抖音/京东旗舰店</td>
+                                    <td id="chan3-ratio" class="py-6 editable" contenteditable="true" data-permanent-val="5% (种子)">5% (种子)</td>
+                                    <td id="chan3-func" class="py-6 text-gray-500 text-xs editable" contenteditable="true" data-permanent-val="品牌窗口，捕捉新流量">品牌窗口，捕捉新流量</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="md:col-span-4 order-1 md:order-2">
+                    <h2 class="text-xs font-bold uppercase tracking-[0.3em] text-gray-400 mb-6">Trend 02</h2>
+                    <h3 id="trend2-title" class="text-3xl serif mb-6 editable" contenteditable="true" data-permanent-val="渠道再平衡：&lt;br&gt;从依赖转向共生">渠道再平衡：<br>从依赖转向共生</h3>
+                    <p id="trend2-desc" class="text-gray-500 text-sm leading-relaxed editable" contenteditable="true" data-permanent-val="我们将加大对淘宝（核心渠道）与抖音/小红书（内容营销）的投入。2027年新渠道需贡献1000万+提货额，以对冲传统渠道的波动风险。">我们将加大对淘宝（核心渠道）与抖音/小红书（内容营销）的投入。2027年新渠道需贡献1000万+提货额，以对冲传统渠道的波动风险。</p>
+                </div>
+            </div>
+
+            <!-- 趋势三：实施路线图 -->
+            <div>
+                <h2 class="text-xs font-bold uppercase tracking-[0.3em] text-gray-400 mb-16 text-center">Strategic Roadmap 2026 - 2028</h2>
+                <div class="max-w-4xl mx-auto space-y-16 border-l border-gray-100 pl-10 ml-6">
+                    <div class="step-node">
+                        <p class="text-xs font-bold uppercase tracking-tighter text-gray-400 mb-2">2026 基础年 Foundation</p>
+                        <p id="step1-title" class="text-lg font-medium serif mb-4 editable" contenteditable="true" data-permanent-val="新品占比回升至 45%，开发流水量降至 1.5">新品占比回升至 45%，开发流水量降至 1.5</p>
+                        <p id="step1-desc" class="text-gray-500 text-xs editable" contenteditable="true" data-permanent-val="完成核心工厂体系建立，结束低效合作，建立专门的新品开发团队。">完成核心工厂体系建立，结束低效合作，建立专门的新品开发团队。</p>
+                    </div>
+                    <div class="step-node">
+                        <p class="text-xs font-bold uppercase tracking-tighter text-blue-500 mb-2">2027 加速年 Acceleration</p>
+                        <p id="step2-title" class="text-lg font-medium serif mb-4 editable" contenteditable="true" data-permanent-val="新品占比 55%，全渠道提货额突破 4,000万">新品占比 55%，全渠道提货额突破 4,000万</p>
+                        <p id="step2-desc" class="text-gray-500 text-xs editable" contenteditable="true" data-permanent-val="全面推行Q1-Q4循环开发时间表，新渠道（抖音/京东）进入规模化变现期。">全面推行Q1-Q4循环开发时间表，新渠道（抖音/京东）进入规模化变现期。</p>
+                    </div>
+                    <div class="step-node">
+                        <p class="text-xs font-bold uppercase tracking-tighter text-gray-400 mb-2">2028+ 稳定增长年 Sustainable Growth</p>
+                        <p id="step3-title" class="text-lg font-medium serif mb-4 editable" contenteditable="true" data-permanent-val="维持新品占比 60%，综合毛利率达 30%">维持新品占比 60%，综合毛利率达 30%</p>
+                        <p id="step3-desc" class="text-gray-500 text-xs editable" contenteditable="true" data-permanent-val="建立成熟的消费者反馈实时响应机制，品牌在中高端泳装市场占据领先地位。">建立成熟的消费者反馈实时响应机制，品牌在中高端泳装市场占据领先地位。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 关键成功因素 -->
+        <section class="mt-40 bg-[#1a1a1a] text-white p-16 rounded-[3rem]">
+            <div class="grid md:grid-cols-2 gap-20">
+                <div>
+                    <h2 class="text-3xl serif mb-12 editable" id="csf-title" contenteditable="true" data-permanent-val="关键成功因素&lt;br&gt;Critical Success Factors">关键成功因素<br>Critical Success Factors</h2>
+                    <ul class="space-y-6">
+                        <li class="flex items-start gap-4">
+                            <span class="text-blue-500 font-bold">01</span>
+                            <div>
+                                <p id="csf1-title" class="font-bold mb-1 editable" contenteditable="true" data-permanent-val="组织支持">组织支持</p>
+                                <p id="csf1-desc" class="text-gray-400 text-xs editable" contenteditable="true" data-permanent-val="优化新品开发团队，优化企划与设计师与打样工厂资源的工作流程。">优化新品开发团队，优化企划与设计师与打样工厂资源的工作流程。</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <span class="text-blue-500 font-bold">02</span>
+                            <div>
+                                <p id="csf2-title" class="font-bold mb-1 editable" contenteditable="true" data-permanent-val="流程优化">流程优化</p>
+                                <p id="csf2-desc" class="text-gray-400 text-xs editable" contenteditable="true" data-permanent-val="严格执行开发周期标准，加强前期沟通。">严格执行开发周期标准，加强前期沟通。</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="flex items-center justify-center">
+                    <div class="text-center">
+                        <p class="text-[10px] uppercase tracking-[0.5em] text-gray-500 mb-6">Strategic Summary</p>
+                        <p id="footer-quote" class="text-5xl serif italic editable" contenteditable="true" data-permanent-val="“从被动应对到主动引领”">“从被动应对到主动引领”</p>
+                        <div class="mt-8 h-[1px] w-24 bg-gray-700 mx-auto"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="max-w-6xl mx-auto px-8 py-16 border-t border-gray-100 flex justify-between items-center text-gray-400 text-[10px] tracking-widest uppercase font-bold">
+        <span>© 2026 Strategic Advisory Group</span>
+        <span>Strictly Confidential</span>
+        <span>Version 2.0</span>
+    </footer>
+
+    <script>
+        // 核心功能 1：加载时还原数据
+        document.addEventListener('DOMContentLoaded', () => {
+            const savedData = JSON.parse(localStorage.getItem('swimwear_strategy_2027_save') || '{}');
+            Object.keys(savedData).forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.innerHTML = savedData[id];
+            });
+            document.body.classList.remove('opacity-0');
+            document.body.classList.add('opacity-100');
+        });
+
+        // 核心功能 2：自动监听并暂存修改内容
+        const saveIndicator = document.getElementById('save-indicator');
+        document.querySelectorAll('.editable').forEach(el => {
+            el.addEventListener('input', () => {
+                const savedData = JSON.parse(localStorage.getItem('swimwear_strategy_2027_save') || '{}');
+                savedData[el.id] = el.innerHTML;
+                localStorage.setItem('swimwear_strategy_2027_save', JSON.stringify(savedData));
+                
+                // 显示状态提示
+                saveIndicator.style.opacity = '1';
+                setTimeout(() => { saveIndicator.style.opacity = '0'; }, 1500);
+            });
+        });
+
+        // 核心功能 3：永久保存修改后的最终代码
+        function saveAndDownload() {
+            // 将当前编辑的内容永久写入 DOM 的 innerHTML 属性
+            document.querySelectorAll('.editable').forEach(el => {
+                el.setAttribute('data-permanent-val', el.innerHTML);
+            });
+
+            // 获取整个网页的克隆代码
+            const htmlContent = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+            const blob = new Blob([htmlContent], { type: 'text/html' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = '2027泳装开发趋势战略规划_已修改版.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+    </script>
+
+</body></html>
